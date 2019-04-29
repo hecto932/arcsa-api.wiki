@@ -59,14 +59,31 @@ Con este metodo podras actualizar un usuario en la base de datos usando su user_
 
 * NECESITAS TOKEN DE AUTORIZACIÓN
 
+**request body**
 ```javascript
 {
-    "name": "Hector Flores",
+    "name": "Hector Flores 22",
     "age": 27,
-    "username": "hecto932",
     "avatar": "https://avatars3.githubusercontent.com/u/5354758?s=460&v=4",
-    "password": "2016250412",
-    "role": "admin"
+    "password": "2016250412"
+}
+```
+
+**response**
+
+```javascript
+{
+    "error": false,
+    "pageNumber": null,
+    "data": {
+        "_id": "5cc7200a813f9653b2aabe4a",
+        "name": "Hector Flores 22",
+        "age": 27,
+        "username": "hecto932",
+        "avatar": "https://avatars3.githubusercontent.com/u/5354758?s=460&v=4",
+        "email": "hecto@arcsa.com.mx",
+        "role": "admin"
+    }
 }
 ```
 
