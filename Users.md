@@ -19,6 +19,8 @@ Usando este método puedes traerte todos los usuarios registrados en el sistema.
 
 Usando este métodos podrás dar de alta usuarios usando la API
 
+**request body**
+
 ```javascript
 {
     "name": "Hector Flores",
@@ -28,6 +30,26 @@ Usando este métodos podrás dar de alta usuarios usando la API
     "email": "hector@me.com",
     "password": "2016250412",
     "role": "admin"
+}
+```
+
+**response**
+
+```javascript
+{
+    "error": false,
+    "pageNumber": null,
+    "numberEntries": 1,
+    "data": [
+        {
+            "_id": "5cc7196e44de2d45adffee99",
+            "name": "Hector Flores",
+            "age": 27,
+            "username": "hecto932",
+            "avatar": "https://avatars3.githubusercontent.com/u/5354758?s=460&v=4",
+            "email": "hector@me.com"
+        }
+    ]
 }
 ```
 
