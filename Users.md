@@ -19,6 +19,11 @@ Usando este método puedes traerte todos los usuarios registrados en el sistema.
 
 Usando este métodos podrás dar de alta usuarios usando la API
 
+Algunas reglas:
+
+* Los roles pueden ser solo: ['admin', 'normal']
+* Las contraseñas deben contener mínimo 10 caracteres.
+
 **request body**
 
 ```javascript
@@ -56,6 +61,9 @@ Usando este métodos podrás dar de alta usuarios usando la API
 ## PUT /api/users/:user_id
 
 Con este metodo podras actualizar un usuario en la base de datos usando su user_id
+
+Algunas reglas: 
+* Para actualizar, puedes cambiar todo, a excepcion del username.
 
 * NECESITAS TOKEN DE AUTORIZACIÓN
 
