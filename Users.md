@@ -25,11 +25,11 @@ Usando este métodos podrás dar de alta usuarios usando la API
 {
     "name": "Hector Flores",
     "age": 27,
-    "username": "hecto932",
+    "username": "hector.arcsa",
     "avatar": "https://avatars3.githubusercontent.com/u/5354758?s=460&v=4",
-    "email": "hector@me.com",
-    "password": "2016250412",
-    "role": "admin"
+    "email": "hector.flores@arcsa.com.mx",
+    "password": "1234567890",
+    "role": "normal"
 }
 ```
 
@@ -42,12 +42,12 @@ Usando este métodos podrás dar de alta usuarios usando la API
     "numberEntries": 1,
     "data": [
         {
-            "_id": "5cc7196e44de2d45adffee99",
+            "_id": "5cc71bcb0c2ac948d987b9a5",
             "name": "Hector Flores",
             "age": 27,
-            "username": "hecto932",
+            "username": "hector.arcsa",
             "avatar": "https://avatars3.githubusercontent.com/u/5354758?s=460&v=4",
-            "email": "hector@me.com"
+            "email": "hector.flores@arcsa.com.mx"
         }
     ]
 }
@@ -56,6 +56,8 @@ Usando este métodos podrás dar de alta usuarios usando la API
 ## PUT /api/users/:user_id
 
 Con este metodo podras actualizar un usuario en la base de datos usando su user_id
+
+* NECESITAS TOKEN DE AUTORIZACIÓN
 
 ```javascript
 {
@@ -71,3 +73,5 @@ Con este metodo podras actualizar un usuario en la base de datos usando su user_
 ## DELETE /api/users/:user_id
 
 Usando este metodo podras eliminar un usuario de la base de datos, si existe.
+
+* NECESITAS TOKEN DE AUTORIZACIÓN
