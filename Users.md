@@ -92,3 +92,18 @@ Con este metodo podras actualizar un usuario en la base de datos usando su user_
 Usando este metodo podras eliminar un usuario de la base de datos, si existe.
 
 * NECESITAS TOKEN DE AUTORIZACIÓN
+
+**response**
+
+```javascript
+{
+    "error": false,
+    "pageNumber": null,
+    "numberEntries": 1,
+    "data": [
+        {
+            "_id": "5cc7200a813f9653b2aabe4a"
+        }
+    ]
+}
+```
